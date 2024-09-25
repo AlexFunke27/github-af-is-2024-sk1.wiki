@@ -20,5 +20,5 @@
 -'git config --global user.email "váš registrační email do email do GitHubu"'
 
 ### Zruseni identifikace (pro vsechny repa v pocitaci)
--'git config user.name'
--'git config --global user.email'
+-'git config --global --unset user.name'
+-'git config --global --unset user.email'
